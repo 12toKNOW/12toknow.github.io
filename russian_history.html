@@ -48,13 +48,13 @@ h2.sec{font-family:Georgia,serif;color:var(--red);font-size:25px;border-bottom:2
 @media(max-width:720px){.cards{grid-template-columns:1fr}}
 .ccard{display:block;background:var(--card);border:1px solid var(--line);border-radius:13px;padding:22px 22px;transition:transform .1s,box-shadow .1s}
 .ccard:hover{transform:translateY(-3px);box-shadow:0 10px 22px rgba(122,34,38,.12);border-color:var(--gold-lt)}
-.ccard.soon{background:#f4efe4;border-style:dashed;cursor:default}
-.ccard.soon:hover{transform:none;box-shadow:none;border-color:var(--line)}
+
+
 .ccard .k{font-size:11.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--gold);margin:0 0 8px}
 .ccard h3{font-family:Georgia,serif;font-size:20px;color:var(--red-dk);margin:0 0 8px}
 .ccard p{font-size:14px;color:#40382f;margin:0 0 14px}
 .ccard .go{font-weight:700;color:var(--red);font-size:14px}
-.ccard .go.soon{color:var(--muted)}
+.ccard 
 .foot-note{color:var(--muted);font-size:13px;margin:6px 0 30px}
 footer{background:var(--red-dk);color:#e7c9c2;font-size:12.5px;padding:22px 0}
 footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px}footer a{color:#eccdaf}
@@ -76,7 +76,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px}f
 
 
 <div class="topbar"><div class="wrap"><span class="brand">Russian History</span>
-<span class="links"><a href="russian_trivia.html">The Trainer</a><a href="russian_history_players.html">The Players</a><a href="russian_atlas.html">The Atlas</a><a href="russian_reading.html">The Reading</a><a href="russian_essays.html">Essays</a><a href="russian_language.html">The Language</a><a href="bookshelf.html">The Russia Shelf</a></span></div></div>
+<span class="links"><a href="russian_trivia.html">The Trainer</a><a href="russian_history_players.html">The Players</a><a href="russian_atlas.html">The Atlas</a><a href="russian_reading.html">The Reading</a><a href="russian_essays.html">Essays</a><a href="russian_language.html">The Language</a><a href="bookshelf.html">The Bookshelf</a></span></div></div>
 
 <div class="hero"><div class="wrap">
 <p class="kick">A 12toKNOW Guide</p>
@@ -126,7 +126,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px}f
     </a>
     <a class="ccard" href="bookshelf.html">
       <p class="k">The Audiobooks</p>
-      <h3>The Russia Shelf</h3>
+      <h3>The Bookshelf</h3>
       <p>The listening shelf — what I've worked through and what's up next, searchable, with the odd novel among the histories.</p>
       <span class="go">Browse the shelf →</span>
     </a>
@@ -222,7 +222,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px}f
   </div>
 
   <h2 class="sec">Essays &amp; open questions</h2>
-  <p class="hint">Short pieces that grew out of the reading — the questions I put to Claude when a claim wanted testing or a tidy story was hiding something. <a href="russian_essays.html">See all essays →</a></p>
+  <p class="hint">Short pieces that grew out of the reading — the questions I put to Claude when a claim wanted testing or a tidy story was hiding something. The eight newest are below; the full set is on the <a href="russian_essays.html">essays page</a>.</p>
   <div class="cards">
     <a class="ccard" href="russian_essay_poltava.html">
       <p class="k">An essay · Ukraine &amp; Peter the Great</p>
@@ -272,97 +272,8 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px}f
       <p>Was Stolypin really a reformer? The peasant as owner, the zemstvo as the real test, the courts-martial and the rebuilt Duma — a reformer, a hangman, and a road not taken.</p>
       <span class="go">Read the essay →</span>
     </a>
-    <a class="ccard" href="russian_essay_ranks.html">
-      <p class="k">An essay · Peter the Great</p>
-      <h3>The Fourteen Rungs</h3>
-      <p>Did the Table of Ranks really replace birth with merit? Peter's fourteen grades opened the nobility to nobodies — and the old families gamed the clock, the top rung meant owning serfs, and a Russian's number became his name.</p>
-      <span class="go">Read the essay →</span>
-    </a>
-    <a class="ccard" href="russian_essay_avvakum.html">
-      <p class="k">An essay · the schism &amp; the state</p>
-      <h3>The Two-Fingered Man</h3>
-      <p>How did a quarrel over how to hold your hand split Russia for three centuries? Archpriest Avvakum against Nikon — Siberia, the Arctic pit, the first Russian autobiography, the fire of 1682 — and why the Old Belief was never really about fingers.</p>
-      <span class="go">Read the essay →</span>
-    </a>
-    <a class="ccard" href="russian_essay_synod.html">
-      <p class="k">An essay · Peter the Great</p>
-      <h3>The Prince-Pope</h3>
-      <p>Was Peter's All-Drunken Synod a wild streak or an instrument of state? Thirty-five years of mock bishops, pigs, and the Great Eagle cup, ending with the Patriarchate abolished — three readings, a test of durability, and the bill.</p>
-      <span class="go">Read the essay →</span>
-    </a>
-    <a class="ccard" href="russian_essay_winter.html">
-      <p class="k">An essay · geography &amp; character</p>
-      <h3>General Winter</h3>
-      <p>Is the cold really "in the blood" of the Russians? The winter as fate, weapon, and myth — why Russia's cold is unlike any other's, what it built, how it turned back Napoleon and Hitler, and how the state turned it inward at Kolyma.</p>
-      <span class="go">Read the essay →</span>
-    </a>
-    <a class="ccard" href="russian_essay_household.html">
-      <p class="k">An essay · culture &amp; character</p>
-      <h3>The Icon and the Rod</h3>
-      <p>How could a household so pious be so cruel? Gorky's <em>My Childhood</em> and the soul of the old Russian household — the icon and the birch rod in the same room, the acceptance of one's lot, and the two Gods under one roof: grandmother's God of mercy against grandfather's God of wrath.</p>
-      <span class="go">Read the essay →</span>
-    </a>
-    <a class="ccard" href="russian_essay_exile.html">
-      <p class="k">An essay · the outer rings</p>
-      <h3>The Outer Rings</h3>
-      <p>How free was a prisoner "released" from the Gulag? Reading Solzhenitsyn's "freedom" in exile — release into a prison without walls. Exile in perpetuity, the "minus" system and the hundred-and-first kilometer, the marked passport, and the social death of the returnee.</p>
-      <span class="go">Read the essay →</span>
-    </a>
-    <a class="ccard" href="russian_essay_vodka.html">
-      <p class="k">An essay · culture &amp; the state</p>
-      <h3>Russia and the Bottle</h3>
-      <p>Why alcohol runs through every Russian book and every period — a four-century codependency between the state and the bottle, from Ivan's taverns to Stalin's monopoly to Gorbachev's failed war on drink, and the demographic cost.</p>
-      <span class="go">Read the essay →</span>
-    </a>
-    <a class="ccard" href="russian_essay_terror.html">
-      <p class="k">An essay · the keystone question</p>
-      <h3>What Was the Terror For?</h3>
-      <p>If it only decimated Russia, what was the point? Labor, terror as a method of rule, the purge of rivals, and an ideology that needed enemies — the purpose hidden inside the apparent madness, and why, by its own measure, it worked.</p>
-      <span class="go">Read the essay →</span>
-    </a>
-    <a class="ccard" href="russian_essay_trotsky.html">
-      <p class="k">An essay · the counterfactual</p>
-      <h3>What If Trotsky Had Won?</h3>
-      <p>Permanent revolution vs socialism in one country — revolution against empire. Why the "gentle Trotsky" is a myth, where his rule would really have diverged, and a sidebar on whether Stalin helped Hitler.</p>
-      <span class="go">Read the essay →</span>
-    </a>
-    <a class="ccard" href="russian_essay_death.html">
-      <p class="k">An essay · a moral question</p>
-      <h3>Was Death Preferable to the Gulag?</h3>
-      <p>The question the prisoners lived inside — Solzhenitsyn's hard-won gratitude against Shalamov's verdict of pure ruin, the theft of any choice, and survival as defiance. Held open, not answered.</p>
-      <span class="go">Read the essay →</span>
-    </a>
-    <a class="ccard" href="russian_essay_records.html">
-      <p class="k">An essay · the bureaucracy</p>
-      <h3>The Ledger of Terror</h3>
-      <p>A police state that shot millions also counted them, in triplicate. Execution quotas, signed shooting lists, and Gulag statistics — how accurate they were, why a regime documents its own crimes, and the Nazi mirror.</p>
-      <span class="go">Read the essay →</span>
-    </a>
-    <a class="ccard" href="russian_essay_split.html">
-      <p class="k">An essay · ideas &amp; enmity</p>
-      <h3>From Marx to Stalin</h3>
-      <p>Marx, the Mensheviks, Lenin, Trotsky, and Stalin side by side — permanent revolution vs socialism in one country, the Stalin–Trotsky feud, Lenin's buried Testament, and the visitor log of the Little Corner.</p>
-      <span class="go">Read the essay →</span>
-    </a>
-    <a class="ccard" href="russian_essay_faith.html">
-      <p class="k">An essay · true believers</p>
-      <h3>The Faith of the Condemned</h3>
-      <p>Why so many the Terror was destroying still believed — ideology as faith, the Party over the self, "if only Stalin knew," and the honest line between belief and coercion.</p>
-      <span class="go">Read the essay →</span>
-    </a>
-    <a class="ccard" href="russian_essay_peasant.html">
-      <p class="k">An essay · the roads not taken</p>
-      <h3>Was Dictatorship Russia's Only Option?</h3>
-      <p>A country four-fifths peasant in 1917 — the argument that this made dictatorship inevitable is serious, and half right. Where it overreaches, and the working alternative Stalin killed on purpose.</p>
-      <span class="go">Read the essay →</span>
-    </a>
-    <a class="ccard" href="russian_essay_ivan.html">
-      <p class="k">An essay · a chosen mirror</p>
-      <h3>Stalin &amp; Ivan the Terrible</h3>
-      <p>Stalin picked Ivan IV as his own reflection — and faulted him for killing too few and repenting too much. What he admired, laid side by side, tells you more than what he denied.</p>
-      <span class="go">Read the essay →</span>
-    </a>
   </div>
+  <p style="text-align:center;margin:22px 0 34px"><a href="russian_essays.html" style="display:inline-block;background:var(--red);color:#fff;text-decoration:none;font-weight:700;padding:11px 22px;border-radius:8px">See all the essays →</a></p>
 
   <h2 class="sec">The reference desk</h2>
   <p class="hint">The back-matter — a scholar's reading map, and the terms and names worth keeping close.</p>
